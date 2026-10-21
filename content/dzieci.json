@@ -1,0 +1,889 @@
+{
+ "intro": "Sekcje, urodziny, wycieczki szkolne i półkolonie. Osobna strefa dla dzieci, instruktorzy, którzy dopasowują zabawę do wieku, i sprzęt na miejscu.",
+ "pages": [
+  {
+   "slug": "sekcje",
+   "title": "Sekcje dla dzieci i młodzieży",
+   "short": "Sekcje",
+   "tag": "4–18 lat · cały rok",
+   "teaser": "Regularne treningi w grupach od przedszkolaków po młodzież. Plus Crossficiaki dla 3–8 lat.",
+   "img": "sekcje.jpg",
+   "price": "od 260 zł",
+   "price_note": "miesięcznie, 1× w tygodniu",
+   "lead": "Sekcje łączą doskonałą zabawę z treningiem. Celem jest nie tylko nauka wspinaczki, ale też zachęta do aktywności fizycznej: wspinanie poprawia zwinność, siłę, wytrzymałość i koordynację, pomaga przy wadach postawy, a przede wszystkim uczy odpowiedzialności za innych, współpracy w grupie i przezwyciężania własnych słabości.",
+   "cta": [
+    "Zapisz dziecko",
+    "https://plan4u.pl/zerwa/wroclaw/panelKlienta.html#/loginSelect"
+   ],
+   "facts": [
+    [
+     "Wiek",
+     "4–18 lat (Crossficiaki od 3)"
+    ],
+    [
+     "Grupy",
+     "początkujący, kontynuacja, zaawansowana, sportowa"
+    ],
+    [
+     "Zajęcia",
+     "1–2 h, 1× lub 2× w tygodniu"
+    ],
+    [
+     "Zapisy",
+     "Panel Klienta, mail lub telefon"
+    ]
+   ],
+   "sections": [
+    {
+     "title": "Jak wygląda trening",
+     "list": [
+      "Rozgrzewka — zabawa i ćwiczenia ogólnorozwojowe, które wzmacniają kondycję i poszczególne partie mięśni.",
+      "Trening wspinaczkowy — w formie zabawy uczymy się techniki wspinania.",
+      "Rozciąganie — poprawiamy gibkość i rozluźniamy mięśnie po treningu."
+     ]
+    },
+    {
+     "title": "Jak wybrać grupę",
+     "rows": [
+      [
+       "Początkujący",
+       "dzieci, które nie chodziły na sekcje. Jeśli dziecko regularnie wspinało się z rodzicami, poprosimy o ocenę indywidualną."
+      ],
+      [
+       "Kontynuacja",
+       "dzieci, które uczestniczyły już w sekcjach."
+      ],
+      [
+       "Zaawansowana",
+       "po sekcjach, zajęcia 2× w tygodniu — dla dzieci, które lubią się wspinać."
+      ],
+      [
+       "Grupa sportowa",
+       "po sekcjach, 2× w tygodniu — dla dzieci, które chcą startować w zawodach (KS Zerwa)."
+      ]
+     ]
+    },
+    {
+     "title": "Harmonogram 2026/27",
+     "timetable": [
+      [
+       "Wt",
+       "8:30–10:00",
+       "Dzieci",
+       7,
+       12,
+       "początkujący i kontynuacja",
+       "Julia Ślęzak",
+       0
+      ],
+      [
+       "Śr",
+       "8:30–10:00",
+       "Dzieci",
+       7,
+       12,
+       "początkujący i kontynuacja",
+       "Tomasz Sordyl",
+       6
+      ],
+      [
+       "Cz",
+       "8:30–10:00",
+       "Dzieci",
+       7,
+       12,
+       "początkujący i kontynuacja",
+       "Maciej Kordyka",
+       0
+      ],
+      [
+       "Sb",
+       "10:00–11:30",
+       "Dzieci",
+       7,
+       12,
+       "początkujący i kontynuacja",
+       "Grzegorz Wawoczny",
+       0
+      ],
+      [
+       "Wt",
+       "14:30–16:00",
+       "Dzieci",
+       7,
+       12,
+       "początkujący i kontynuacja",
+       "Michał Leśnowolski",
+       0
+      ],
+      [
+       "Śr",
+       "14:30–16:00",
+       "Dzieci",
+       7,
+       12,
+       "początkujący i kontynuacja",
+       "Maciej Kordyka",
+       0
+      ],
+      [
+       "Cz",
+       "14:30–16:00",
+       "Dzieci",
+       7,
+       13,
+       "początkujący i kontynuacja",
+       "Julia Ślęzak",
+       2
+      ],
+      [
+       "Pt",
+       "14:30–16:00",
+       "Dzieci",
+       7,
+       12,
+       "początkujący",
+       "Włodek Hryniuk",
+       0
+      ],
+      [
+       "Pn",
+       "15:00–16:00",
+       "Przedszkolaki",
+       4,
+       6,
+       "początkujący",
+       "Julia Ślęzak",
+       0
+      ],
+      [
+       "Śr",
+       "15:00–16:00",
+       "Przedszkolaki",
+       4,
+       5,
+       "początkujący",
+       "Julia Ślęzak",
+       0
+      ],
+      [
+       "Wt",
+       "15:30–17:00",
+       "Młodzież",
+       13,
+       17,
+       "początkujący",
+       "Maciej Kordyka",
+       0
+      ],
+      [
+       "Pt",
+       "16:00–17:00",
+       "Dzieci młodsze",
+       5,
+       7,
+       "początkujący i kontynuacja",
+       "Natalia Nowakowska",
+       0
+      ],
+      [
+       "Pn",
+       "16:00–17:30",
+       "Dzieci",
+       6,
+       9,
+       "początkujący i kontynuacja",
+       "Natalia Nowakowska",
+       0
+      ],
+      [
+       "Pn",
+       "16:00–17:30",
+       "Dzieci",
+       11,
+       14,
+       "kontynuacja",
+       "Michał Leśnowolski",
+       0
+      ],
+      [
+       "Wt",
+       "16:00–17:30",
+       "Dzieci",
+       6,
+       9,
+       "kontynuacja",
+       "Julia Ślęzak",
+       0
+      ],
+      [
+       "Wt",
+       "16:00–17:30",
+       "Dzieci",
+       10,
+       15,
+       "zaawansowana",
+       "Michał Leśnowolski",
+       2
+      ],
+      [
+       "Śr",
+       "16:00–17:30",
+       "Dzieci",
+       7,
+       10,
+       "kontynuacja",
+       "Włodek Hryniuk",
+       0
+      ],
+      [
+       "Śr",
+       "16:00–17:30",
+       "Dzieci",
+       6,
+       9,
+       "początkujący",
+       "Michał Leśnowolski",
+       0
+      ],
+      [
+       "Cz",
+       "16:00–17:30",
+       "Dzieci",
+       6,
+       9,
+       "początkujący",
+       "Włodek Hryniuk",
+       0
+      ],
+      [
+       "Cz",
+       "16:00–17:30",
+       "Dzieci",
+       10,
+       15,
+       "zaawansowana",
+       "Michał Leśnowolski",
+       0
+      ],
+      [
+       "Cz",
+       "16:15–17:15",
+       "Dzieci młodsze",
+       5,
+       7,
+       "kontynuacja",
+       "Julia Ślęzak",
+       0
+      ],
+      [
+       "Pn",
+       "16:15–17:45",
+       "Dzieci",
+       10,
+       13,
+       "początkujący",
+       "Julia Ślęzak",
+       0
+      ],
+      [
+       "Wt",
+       "16:15–17:45",
+       "Dzieci",
+       10,
+       13,
+       "kontynuacja",
+       "Włodek Hryniuk",
+       0
+      ],
+      [
+       "Śr",
+       "16:15–17:45",
+       "Dzieci",
+       10,
+       13,
+       "początkujący",
+       "Maciej Kordyka",
+       0
+      ],
+      [
+       "Śr",
+       "16:15–17:45",
+       "Dzieci",
+       11,
+       14,
+       "kontynuacja",
+       "Julia Ślęzak",
+       0
+      ],
+      [
+       "Pn",
+       "16:30–18:00",
+       "Młodzież",
+       14,
+       17,
+       "początkujący",
+       "Paweł Gołębiowski",
+       0
+      ],
+      [
+       "Cz",
+       "16:30–18:00",
+       "Dzieci",
+       9,
+       11,
+       "początkujący",
+       "Artur Bleichert",
+       0
+      ],
+      [
+       "Pt",
+       "16:30–18:00",
+       "Dzieci",
+       10,
+       14,
+       "kontynuacja",
+       "Michał Leśnowolski",
+       0
+      ],
+      [
+       "Pt",
+       "16:30–18:00",
+       "Dzieci",
+       7,
+       10,
+       "kontynuacja",
+       "Julia Ślęzak",
+       0
+      ],
+      [
+       "Wt",
+       "16:45–18:45",
+       "Młodzież",
+       14,
+       17,
+       "zaawansowana",
+       "Jaś Krajewski",
+       4
+      ],
+      [
+       "Cz",
+       "16:45–18:45",
+       "Młodzież",
+       14,
+       18,
+       "zaawansowana",
+       "Jaś Krajewski",
+       1
+      ],
+      [
+       "Pt",
+       "17:00–18:30",
+       "Dzieci (sekcja rodzinna)",
+       7,
+       12,
+       "początkujący",
+       "Natalia Nowakowska",
+       0
+      ],
+      [
+       "Śr",
+       "17:00–19:00",
+       "Młodzież KS Zerwa",
+       12,
+       17,
+       "grupa sportowa",
+       "Bartek Nowik",
+       0
+      ],
+      [
+       "Pt",
+       "17:00–19:00",
+       "Młodzież",
+       14,
+       17,
+       "kontynuacja",
+       "Artur Bleichert",
+       0
+      ],
+      [
+       "Pn",
+       "17:00–20:00",
+       "Młodzież KS Zerwa",
+       12,
+       17,
+       "grupa sportowa",
+       "Bartek Nowik",
+       0
+      ],
+      [
+       "Pn",
+       "17:15–19:15",
+       "Młodzież",
+       14,
+       17,
+       "kontynuacja",
+       "Artur Bleichert",
+       0
+      ],
+      [
+       "Pn",
+       "17:30–19:00",
+       "Dzieci",
+       8,
+       11,
+       "kontynuacja",
+       "Tomasz Sordyl",
+       0
+      ],
+      [
+       "Cz",
+       "17:30–19:00",
+       "Dzieci",
+       10,
+       13,
+       "kontynuacja",
+       "Julia Ślęzak",
+       0
+      ],
+      [
+       "Śr",
+       "17:45–19:15",
+       "Dzieci",
+       10,
+       13,
+       "początkujący",
+       "Włodek Hryniuk",
+       0
+      ],
+      [
+       "Cz",
+       "17:45–19:15",
+       "Dzieci",
+       6,
+       11,
+       "kontynuacja",
+       "Włodek Hryniuk",
+       0
+      ],
+      [
+       "Pn",
+       "17:45–19:45",
+       "Młodzież KS Zerwa",
+       10,
+       16,
+       "grupa sportowa",
+       "Michał Leśnowolski",
+       0
+      ],
+      [
+       "Wt",
+       "17:45–19:45",
+       "Młodzież KS Zerwa",
+       9,
+       13,
+       "grupa sportowa",
+       "Michał Leśnowolski",
+       0
+      ],
+      [
+       "Wt",
+       "17:45–19:45",
+       "Dzieci",
+       10,
+       15,
+       "kontynuacja",
+       "Julia Ślęzak",
+       1
+      ],
+      [
+       "Śr",
+       "17:45–19:45",
+       "Młodzież KS Zerwa",
+       10,
+       16,
+       "grupa sportowa",
+       "Michał Leśnowolski",
+       0
+      ],
+      [
+       "Cz",
+       "17:45–19:45",
+       "Młodzież KS Zerwa",
+       9,
+       13,
+       "grupa sportowa",
+       "Michał Leśnowolski",
+       0
+      ],
+      [
+       "Pn",
+       "18:00–19:30",
+       "Dzieci",
+       10,
+       13,
+       "kontynuacja",
+       "Julia Ślęzak",
+       0
+      ],
+      [
+       "Wt",
+       "18:00–19:30",
+       "Dzieci",
+       9,
+       13,
+       "zaawansowana",
+       "Włodek Hryniuk",
+       1
+      ],
+      [
+       "Śr",
+       "18:00–19:30",
+       "Dzieci",
+       6,
+       9,
+       "początkujący",
+       "Julia Ślęzak",
+       0
+      ],
+      [
+       "Cz",
+       "18:00–19:30",
+       "Dzieci",
+       11,
+       14,
+       "zaawansowana",
+       "Maciej Kordyka",
+       0
+      ],
+      [
+       "Pt",
+       "18:15–19:45",
+       "Dzieci",
+       7,
+       10,
+       "początkujący",
+       "Michał Leśnowolski",
+       0
+      ],
+      [
+       "Pt",
+       "18:15–19:45",
+       "Dzieci",
+       7,
+       12,
+       "kontynuacja",
+       "Julia Ślęzak",
+       0
+      ],
+      [
+       "Pt",
+       "18:30–20:00",
+       "Młodzież",
+       13,
+       17,
+       "początkujący i kontynuacja",
+       "Maciej Kordyka",
+       0
+      ]
+     ],
+     "note": "Stan wolnych miejsc z 21.10.2026 — aktualny sprawdzisz w Panelu Klienta albo pod numerem 500 706 192."
+    },
+    {
+     "title": "Cennik (za miesiąc)",
+     "rows": [
+      [
+       "Przedszkolaki",
+       "1 h, 1× w tygodniu — 260 zł"
+      ],
+      [
+       "Dzieci 1×",
+       "1,5 h, 1× w tygodniu — 310 zł"
+      ],
+      [
+       "Dzieci 2×",
+       "1,5 h, 2× w tygodniu — 530 zł"
+      ],
+      [
+       "Młodzież 1×",
+       "1× w tygodniu (początkująca 1,5 h, kontynuacja 2 h) — 310 zł"
+      ],
+      [
+       "Młodzież 2×",
+       "2× w tygodniu (początkująca 1,5 h, kontynuacja 2 h) — 530 zł"
+      ]
+     ]
+    },
+    {
+     "title": "Crossficiaki — 3–8 lat",
+     "text": "Sportowa zabawa z elementami crossfitu: ćwiczenia ogólnorozwojowe, „siłowanki”, koordynacja, równowaga i mięśnie głębokie — dopasowane do wieku i możliwości dziecka. Prowadzi Janusz Kamion, nauczyciel dyplomowany z 18-letnim stażem w szkole podstawowej we Wrocławiu.",
+     "rows": [
+      [
+       "Piątek 17:00",
+       "dzieci 3–5 lat (45 min)"
+      ],
+      [
+       "Piątek 18:00",
+       "dzieci 6–8 lat (60 min)"
+      ],
+      [
+       "Cena",
+       "50 zł za zajęcia; zapisy na pojedyncze zajęcia, liczba miejsc ograniczona"
+      ]
+     ],
+     "link": [
+      "Zapisz na Crossficiaki",
+      "https://plan4u.pl/zerwa/wroclaw/bookItWeek.html#/form/step1/82"
+     ]
+    }
+   ],
+   "links": [
+    [
+     "Napisz: kontakt@zerwa.pl",
+     "mailto:kontakt@zerwa.pl"
+    ],
+    [
+     "Zadzwoń: 500 706 192",
+     "tel:+48500706192"
+    ],
+    [
+     "Oświadczenie rodzica (PDF)",
+     "https://zerwa.pl/wp-content/uploads/2023/10/NIEPELNOLETNI_oswiadczenie-rodzicow_ZERWA-2023.pdf"
+    ]
+   ]
+  },
+  {
+   "slug": "urodziny",
+   "title": "Urodziny na ściance",
+   "short": "Urodziny",
+   "tag": "od 7 lat · 2 godziny",
+   "teaser": "Dwie godziny wspinania, tort w salce urodzinowej i Wielkie Wyzwanie Zerwy.",
+   "img": "urodziny.jpg",
+   "price": "890 zł",
+   "price_note": "do 10 dzieci · każde kolejne +80 zł",
+   "lead": "Oryginalne przyjęcie na ścianie wspinaczkowej: dwie godziny zabawy, radości i wspólnych wyzwań. Nie potrzeba doświadczenia — urodziny prowadzą instruktorzy WOW Zerwa i dopasowują zabawę do wieku i możliwości gości.",
+   "cta": [
+    "Zarezerwuj termin",
+    "mailto:kontakt@zerwa.pl?subject=Urodziny%20na%20Zerwie"
+   ],
+   "facts": [
+    [
+     "Czas",
+     "2 godziny"
+    ],
+    [
+     "Wiek",
+     "jubilat i goście od 7 lat (młodszym rodzeństwem też się zajmiemy)"
+    ],
+    [
+     "Grupa",
+     "do 18 dzieci — większa? napisz"
+    ],
+    [
+     "Rodzice",
+     "−20% na kawę i ciasto w kawiarni"
+    ]
+   ],
+   "sections": [
+    {
+     "title": "Jak wyglądają urodziny",
+     "rows": [
+      [
+       "1 · Poznajemy ścianę",
+       "rozgrzewka z instruktorami, zasady bezpieczeństwa i swobodne wspinanie — dzieci oswajają się z wysokością i próbują różnych dróg we własnym tempie."
+      ],
+      [
+       "2 · Czas na tort",
+       "po ok. 45 minutach 15–20 minut przerwy w salce urodzinowej. Tort i przekąski możecie przynieść albo zamówić poczęstunek u nas."
+      ],
+      [
+       "3 · Wielkie Wyzwanie Zerwy",
+       "wspólne zadania wspinaczkowe — każde przybliża całą grupę do celu. Bez rywalizacji: liczy się współpraca, spryt i wsparcie."
+      ],
+      [
+       "4 · Finał",
+       "nie zdradzamy — to część niespodzianki."
+      ]
+     ]
+    },
+    {
+     "title": "W pakiecie",
+     "list": [
+      "2 godziny urodzin wspinaczkowych",
+      "opieka instruktorów WOW Zerwa",
+      "cały potrzebny sprzęt wspinaczkowy",
+      "salka urodzinowa dla Waszej grupy",
+      "zaproszenia dla gości",
+      "pamiątkowe dyplomy",
+      "koszulka WOW Zerwa dla jubilata"
+     ]
+    },
+    {
+     "title": "Dodatki",
+     "rows": [
+      [
+       "Zastawa",
+       "talerzyki, kubeczki, widelczyki — 10 zł/os"
+      ],
+      [
+       "Poczęstunek",
+       "paluszki, chrupki, popcorn, żelki, mus owocowy, woda, soczek — 25 zł/os"
+      ],
+      [
+       "Medale",
+       "pamiątkowe medale dla wszystkich — 10 zł/os"
+      ]
+     ]
+    },
+    {
+     "title": "Dobrze wiedzieć",
+     "list": [
+      "Jeśli jubilat lub goście byli już na urodzinach na Zerwie, powiedz przy rezerwacji — przygotujemy inny wariant Wielkiego Wyzwania.",
+      "Wszystko możecie przygotować sami, łącznie z tortem.",
+      "W czasie urodzin rodzice mogą zostać w kawiarni z 20% rabatem na kawę i ciasto."
+     ]
+    }
+   ],
+   "links": [
+    [
+     "Napisz: kontakt@zerwa.pl",
+     "mailto:kontakt@zerwa.pl"
+    ],
+    [
+     "Zadzwoń: 500 706 192",
+     "tel:+48500706192"
+    ]
+   ]
+  },
+  {
+   "slug": "szkoly",
+   "title": "Zajęcia dla szkół",
+   "short": "Dla szkół",
+   "tag": "przedszkola · szkoły · rok 2026/27",
+   "teaser": "Wycieczki klasowe i cykliczne lekcje W-F na ściance, prowadzone przez instruktorów.",
+   "img": "szkoly.jpg",
+   "price": "od 49 zł",
+   "price_note": "za osobę",
+   "lead": "Aktywne zajęcia dla grup szkolnych: ruch, dobra zabawa i nauka nowych umiejętności. Program dopasowujemy do wieku i doświadczenia — pierwsza wizyta zaczyna się od podstaw, a klasy, które już się wspinały, dostają trudniejsze wyzwania.",
+   "cta": [
+    "Zarezerwuj zajęcia",
+    "mailto:kontakt@zerwa.pl?subject=Zaj%C4%99cia%20dla%20szko%C5%82y"
+   ],
+   "facts": [
+    [
+     "Dla kogo",
+     "przedszkola, szkoły podstawowe i ponadpodstawowe"
+    ],
+    [
+     "Grupa",
+     "min. 18 osób (W-F cykliczny: min. 14)"
+    ],
+    [
+     "Zabierz",
+     "strój sportowy i zmienne obuwie"
+    ],
+    [
+     "Bonus",
+     "rabat dla klas, które już nas odwiedziły"
+    ]
+   ],
+   "sections": [
+    {
+     "title": "Pakiety",
+     "rows": [
+      [
+       "Podstawowy · 55 zł/os",
+       "90 minut: rozgrzewka, zasady bezpieczeństwa, podstawy techniki, wspinanie z liną i na boulderach. W cenie wejście, sprzęt i opieka instruktorów. Grupa min. 18 osób."
+      ],
+      [
+       "Rozszerzony · 75 zł/os",
+       "90 minut wspinania jak w pakiecie podstawowym + 45 minut warsztatów linowych: sprzęt, podstawowe węzły i praca z liną. Łącznie 135 minut, grupa min. 18 osób."
+      ],
+      [
+       "W-F cykliczny · 49 zł/os",
+       "regularne 90-minutowe zajęcia jako alternatywa lub uzupełnienie lekcji W-F — rozwijają technikę, koordynację i koncentrację. Min. 14 osób, min. 2× w miesiącu."
+      ]
+     ]
+    },
+    {
+     "title": "Dlaczego warto",
+     "list": [
+      "Każdy działa na swoim poziomie — trudność dopasowujemy do wieku i doświadczenia grupy.",
+      "Wspinanie angażuje ciało i koncentrację: koordynacja, równowaga, planowanie ruchów.",
+      "Naturalnie buduje współpracę i odpowiedzialność za innych.",
+      "Bezpieczeństwo jest częścią programu — uczestnicy poznają zasady wspinania i korzystania ze sprzętu.",
+      "Program rośnie razem z grupą — klasy, które wracają, dostają nowe wyzwania."
+     ]
+    }
+   ],
+   "links": [
+    [
+     "Napisz: kontakt@zerwa.pl",
+     "mailto:kontakt@zerwa.pl"
+    ],
+    [
+     "Zadzwoń: 500 706 192",
+     "tel:+48500706192"
+    ]
+   ]
+  },
+  {
+   "slug": "ferie",
+   "title": "Ferie zimowe — półkolonie",
+   "short": "Ferie",
+   "tag": "7–12 lat · ferie 2027",
+   "teaser": "Półkolonie wspinaczkowe z posiłkami i opieką od 7:45 do 16:15. Oferta 2027 już niebawem.",
+   "img": "ferie.jpg",
+   "price": "wkrótce",
+   "price_note": "cena i zapisy na ferie 2027 wkrótce",
+   "lead": "Aktywne ferie na ścianie: dzieci są pod opieką animatorów, wychowawców kolonijnych i instruktorów wspinania, dostają pełnowartościowe posiłki, poznają technikę wspinaczkową, wiązanie węzłów i komendy. Nie wymagamy umiejętności wspinaczkowych.",
+   "cta": [
+    "Zapytaj o ferie 2027",
+    "mailto:kontakt@zerwa.pl?subject=Ferie%202027"
+   ],
+   "facts": [
+    [
+     "Wiek",
+     "7–12 lat"
+    ],
+    [
+     "Kiedy",
+     "pn–pt, oba tygodnie ferii"
+    ],
+    [
+     "Godziny",
+     "zajęcia 8:00–16:00, opieka 7:45–16:15"
+    ],
+    [
+     "Status",
+     "oferta 2027 wkrótce"
+    ]
+   ],
+   "sections": [
+    {
+     "title": "Co robimy",
+     "list": [
+      "nauka techniki wspinaczkowej dopasowana do możliwości dziecka",
+      "wiązanie węzłów i komendy wspinaczkowe",
+      "zabawa, ruch i nowe przyjaźnie zamiast ferii przed ekranem",
+      "pełnowartościowe posiłki każdego dnia"
+     ]
+    },
+    {
+     "title": "Gdzie",
+     "text": "Wrocławski Ośrodek Wspinaczkowy Zerwa, ul. Szczecińska 17D (zjazd Stadion z Autostradowej Obwodnicy Wrocławia)."
+    }
+   ],
+   "links": [
+    [
+     "Napisz: kontakt@zerwa.pl",
+     "mailto:kontakt@zerwa.pl"
+    ],
+    [
+     "Zadzwoń: 500 706 192",
+     "tel:+48500706192"
+    ]
+   ]
+  }
+ ]
+}

@@ -73,7 +73,11 @@ leading color. Static HTML, CSS and JS, with no build step.
   - Team: `content/team.json` → `zespol/index.html` (portrait grid, bio in a dialog) and the
     portrait strip on the homepage between `<!-- team:start -->` and `<!-- team:end -->`.
     Photos: `assets/img/team/<slug>.jpg` (600×900).
+  - Kids: `content/dzieci.json` → `dzieci/index.html` (four tiles) and `dzieci/<slug>/`
+    (sekcje with a filterable timetable, urodziny, szkoły, ferie), plus the four tiles on
+    the homepage between `<!-- kids:start -->` and `<!-- kids:end -->`. Photos in
+    `assets/img/dzieci/`. Free places in the timetable are a snapshot (21.10.2026).
   - Documents: `content/documents.json` → `dokumenty/index.html`. PDFs stay hosted on
     zerwa.pl; the homepage links them from the FAQ, the price-list note, the visit
     planner (for kids) and the footer.
-- Next candidates: `/dzieci/` (sekcje, urodziny, szkoły, ferie), `/dorosli/`, `/cennik/`.
+- Next candidates: `/dorosli/` (sekcje, dla firm, trening ogólnorozwojowy), `/cennik/`.
