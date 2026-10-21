@@ -1,0 +1,533 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zerwa — ścianka wspinaczkowa Wrocław</title>
+  <meta name="description" content="WOW Zerwa — 13 m ściany z liną, 300 m² boulderowni, strefa dla dzieci, strefa treningowa i kawiarnia. ul. Szczecińska 17D, Wrocław.">
+  <meta name="theme-color" content="#006273">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<!-- ───────────────── NAV ───────────────── -->
+<header class="nav" id="nav">
+  <a class="nav__logo" href="#top" aria-label="Zerwa — strona główna">
+    <img src="assets/img/logo-teal.svg" alt="Zerwa" width="110" height="32">
+  </a>
+  <nav class="nav__links" id="nav-links" aria-label="Główna">
+    <a href="#strefy">Strefy</a>
+    <a href="#start">Jak zacząć</a>
+    <a href="#plan">Pierwsza wizyta</a>
+    <a href="#cennik">Cennik</a>
+    <a href="#wydarzenia">Wydarzenia</a>
+    <a href="#kawiarnia">Kawiarnia</a>
+    <a href="#kontakt">Kontakt</a>
+  </nav>
+  <button class="nav__toggle mono" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+  <a class="status" href="#kontakt" data-status>
+    <span class="status__dot"></span>
+    <span class="status__label">Godziny otwarcia</span>
+    <span class="status__time mono" data-clock></span>
+  </a>
+</header>
+
+<!-- ───────────────── ALTIMETER: the page is a 13 m wall ───────────────── -->
+<aside class="alti" data-alti aria-label="Wysokość na ścianie">
+  <div class="alti__rail" data-alti-rail>
+    <span class="alti__fill" data-alti-fill></span>
+    <span class="alti__climber" data-alti-climber><b data-alti-m>0,0</b> m</span>
+  </div>
+</aside>
+<div class="summit" data-summit role="status" aria-live="polite">
+  <p><b>TOP! 13 m.</b> Strona zrobiona — czas na prawdziwą ścianę.</p>
+  <a href="#kontakt">Jak dojechać →</a>
+</div>
+
+<main id="top">
+
+<!-- ───────────────── HERO ───────────────── -->
+<section class="hero panel">
+  <div class="holds" data-holds aria-hidden="true">
+    <svg class="hold" style="--x:70%;--y:10%;--s:118px;--d:.6" viewBox="0 0 100 100"><path class="hold--fill" d="M15 30Q50 5 85 30Q97 56 75 76Q50 96 25 76Q4 56 15 30ZM34 46Q50 30 66 46Q60 57 50 58Q40 57 34 46Z" fill-rule="evenodd"/><circle cx="50" cy="70" r="4"/></svg>
+    <svg class="hold" style="--x:84%;--y:24%;--s:86px;--d:1.1" viewBox="0 0 100 100"><path class="hold--line" d="M8 70Q20 20 60 18Q95 20 92 60Q88 86 50 86Q15 86 8 70Z"/><circle cx="52" cy="54" r="4"/></svg>
+    <svg class="hold" style="--x:58%;--y:2%;--s:70px;--d:.9" viewBox="0 0 100 100"><path class="hold--soft" d="M10 60Q12 40 40 36L88 34Q97 37 92 50Q86 66 50 70Q20 72 10 60Z"/><circle cx="54" cy="52" r="4"/></svg>
+    <svg class="hold" style="--x:90%;--y:4%;--s:62px;--d:1.4" viewBox="0 0 100 100"><path class="hold--fill" d="M30 10Q55 0 62 30L70 75Q72 95 50 92Q30 90 32 70L26 35Q24 18 30 10Z"/><circle cx="48" cy="56" r="4"/></svg>
+    <svg class="hold" style="--x:78%;--y:44%;--s:96px;--d:.7" viewBox="0 0 100 100"><path class="hold--line" d="M50 8Q86 10 92 46Q94 84 52 92Q12 90 8 52Q10 12 50 8ZM50 34Q64 36 64 50Q62 64 50 64Q36 62 36 50Q38 36 50 34Z" fill-rule="evenodd"/></svg>
+    <p class="holds__hint" data-holds-hint>
+      <span>chwyć i przestaw</span>
+      <svg viewBox="0 0 64 44" aria-hidden="true"><path d="M3 40C12 22 30 10 56 8"/><path d="M47 2l10 6-9 7"/></svg>
+    </p>
+  </div>
+  <div class="wrap">
+    <h1 class="hero__title">
+      Wpadnij <br>
+      na <span class="accent">wspin</span>.
+    </h1>
+    <div class="hero__meta">
+      <div class="hero__info">
+        <p class="hero__lead">Ściana z liną, boulderownia, strefa dla dzieci, strefa treningowa i&nbsp;kawiarnia — pod jednym dachem na Szczecińskiej&nbsp;17D. Bez rezerwacji, bez limitu czasu.</p>
+        <a class="live" href="#start" data-live>
+          <span class="live__dot"></span>
+          <span data-live-open>Otwarte 7 dni w tygodniu</span>
+          <span class="live__sep">·</span>
+          <span>najbliższe „Zacznij od ZERwA”: <b data-live-intro>środa 19:00</b></span>
+          <span aria-hidden="true">→</span>
+        </a>
+      </div>
+      <div class="hang" data-hang>
+        <button class="hang__hold" type="button" data-hang-hold aria-label="Przytrzymaj chwyt">
+          <svg viewBox="0 0 120 90" aria-hidden="true"><path d="M8 52C6 26 34 8 62 9s52 14 50 38c-1 18-14 22-26 17-9-4-15-12-26-12S38 62 28 68C16 75 9 66 8 52Z"/><circle cx="58" cy="30" r="5"/></svg>
+        </button>
+        <div class="hang__panel">
+          <p class="mono hang__k" data-hang-k>Test chwytu · przytrzymaj chwyt</p>
+          <p class="hang__time"><span data-hang-time>0,00</span><small>s</small></p>
+          <div class="hang__pump" aria-hidden="true"><i data-hang-pump></i></div>
+          <p class="hang__msg" data-hang-msg aria-live="polite">Złap i nie puszczaj. Chwyt będzie uciekał.</p>
+        </div>
+      </div>
+    </div>
+    <ul class="hero__facts">
+      <li><b>13 m</b> ściany z liną</li>
+      <li><b>150+</b> dróg</li>
+      <li><b>300 m²</b> boulderowni</li>
+      <li><b>7 dni</b> w tygodniu</li>
+    </ul>
+  </div>
+</section>
+
+
+
+<!-- ───────────────── 01 MANIFEST ───────────────── -->
+<section class="manifest wrap panel" data-reveal-words>
+  <div class="manifest__grid">
+  <div class="manifest__body">
+  <p class="manifest__text" data-words>
+    Brakuje Ci zajęć po pracy albo po szkole? Wydaje Ci się, że w Twoim życiu brakuje adrenaliny? Pozwól nam to zmienić.
+  </p>
+  <div class="stats">
+    <div class="stat"><span class="stat__num" data-count="13">13</span><span class="stat__unit">m</span><p>wysokości ściany z liną</p></div>
+    <div class="stat"><span class="stat__num" data-count="150">150</span><span class="stat__unit">+</span><p>regularnie przekręcanych dróg</p></div>
+    <div class="stat"><span class="stat__num" data-count="300">300</span><span class="stat__unit">m²</span><p>boulderowni</p></div>
+    <div class="stat"><span class="stat__num" data-count="25">25</span><span class="stat__unit">×</span><p>edycji zawodów Rezerwa Mocy</p></div>
+  </div>
+  </div>
+  <figure class="manifest__photo"><img src="assets/img/hero.jpg" alt="Wspinaczka na ścianie z liną na WOW Zerwa" loading="lazy"></figure>
+  </div>
+</section>
+
+<!-- ───────────────── 02 STREFY (horizontal) ───────────────── -->
+<section class="zones" id="strefy" data-alti-mark="Strefy">
+  <div class="zones__sticky">
+    <div class="zones__head wrap">
+      <h2 class="h2">Cztery sposoby,<br>żeby się zmęczyć.</h2>
+    </div>
+    <div class="zones__track" data-hscroll>
+      <article class="zone">
+        <figure><img src="assets/img/rope.jpg" alt="Ściana do wspinania z liną" loading="lazy"></figure>
+        <div class="zone__body">
+          <span class="mono zone__no">01 / Lina</span>
+          <h3>Wspinanie z liną</h3>
+          <p>13 metrów ściany, ponad 40 stanowisk i ok. 150 dróg układanych przez najlepszych routesetterów w kraju. Są też stanowiska z autoasekuracją.</p>
+        </div>
+      </article>
+      <article class="zone">
+        <figure><img src="assets/img/boulder-a.jpg" alt="Boulderownia na WOW Zerwa" loading="lazy"></figure>
+        <div class="zone__body">
+          <span class="mono zone__no">02 / Bouldering</span>
+          <h3>Boulderownia</h3>
+          <p>Ponad 300 m² ścian do ok. 4 m, z grubym materacem zamiast liny. Kilkadziesiąt regularnie zmienianych boulderów, od pierwszych kroków po projekty na lata.</p>
+        </div>
+      </article>
+      <article class="zone">
+        <figure><img src="assets/img/kids.jpg" alt="Dzieci wspinające się na ściance" loading="lazy"></figure>
+        <div class="zone__body">
+          <span class="mono zone__no">03 / Dzieci</span>
+          <h3>Strefa dla dzieci</h3>
+          <p>Osobna, niższa boulderownia z chwytami przykręconymi tak, żeby dawały dużo frajdy. Wspinanie rodzinne od najmłodszych lat.</p>
+        </div>
+      </article>
+      <article class="zone">
+        <figure><img src="assets/img/training.jpg" alt="Trening na chwytotablicach" loading="lazy"></figure>
+        <div class="zone__body">
+          <span class="mono zone__no">04 / Trening</span>
+          <h3>Strefa treningowa</h3>
+          <p>Chwytotablice i sprzęt do treningu ogólnorozwojowego. Dobre miejsce na rozgrzewkę albo na sesję siłową dla tych, którzy o wspinaniu już trochę wiedzą.</p>
+        </div>
+      </article>
+    </div>
+    <div class="zones__progress" aria-hidden="true"><span data-hprogress></span></div>
+  </div>
+</section>
+
+<!-- ───────────────── 03 JAK ZACZĄĆ ───────────────── -->
+<section class="start wrap panel" id="start" data-alti-mark="Start">
+  <div class="start__aside">
+    <h2 class="h2">Nie potrzebujesz niczego poza chęciami.</h2>
+    <div class="next" data-next>
+      <p class="mono next__k"><span class="next__dot"></span>Najbliższe „Zacznij od ZERwA”</p>
+      <p class="next__when" data-next-when>Środa 19:00 · Sobota 15:00</p>
+      <p class="next__count mono" data-next-count></p>
+      <button class="link-btn mono" type="button" data-ics="intro">+ Dodaj do kalendarza</button>
+    </div>
+  </div>
+  <ol class="steps" data-steps>
+    <li class="step">
+      <span class="step__no mono">01</span>
+      <div>
+        <h3>Po prostu przyjdź</h3>
+        <p>Wizyty nie trzeba umawiać. Weź wygodny strój sportowy i powiedz na recepcji, że jesteś pierwszy raz. Wejście nie jest ograniczone czasowo.</p>
+      </div>
+    </li>
+    <li class="step">
+      <span class="step__no mono">02</span>
+      <div>
+        <h3>Wypożycz sprzęt</h3>
+        <p>Buty, uprząż i woreczek z magnezją wypożyczysz na miejscu — cały zestaw za 23&nbsp;zł.</p>
+      </div>
+    </li>
+    <li class="step">
+      <span class="step__no mono">03</span>
+      <div>
+        <h3>Zacznij od ZERwA</h3>
+        <p>Godzinne zajęcia wprowadzające z instruktorem w cenie wejściówki. <strong>Środa 19:00</strong> i <strong>sobota 15:00</strong>.</p>
+      </div>
+    </li>
+    <li class="step">
+      <span class="step__no mono">04</span>
+      <div>
+        <h3>Kurs ABC Wspinania</h3>
+        <p>8 zajęć po 2 godziny, raz w tygodniu. Technika, asekuracja z dołu i na wędkę, a w cenie (720&nbsp;zł) także karnet na 8 wejść z uprzężą.</p>
+      </div>
+    </li>
+    <span class="steps__line" aria-hidden="true"><span data-steps-fill></span></span>
+  </ol>
+</section>
+
+<!-- ───────────────── PLAN PIERWSZEJ WIZYTY ───────────────── -->
+<section class="plan panel" id="plan">
+  <div class="wrap plan__grid">
+    <div>
+      <h2 class="h2">Pierwsza wizyta w&nbsp;trzech kliknięciach.</h2>
+      <form class="quiz" data-quiz>
+        <fieldset>
+          <legend>Kto przychodzi?</legend>
+          <label class="chip"><input type="radio" name="who" value="solo" checked><span>Ja</span></label>
+          <label class="chip"><input type="radio" name="who" value="kid"><span>Ja + dziecko</span></label>
+          <label class="chip"><input type="radio" name="who" value="crew"><span>Ekipa</span></label>
+        </fieldset>
+        <fieldset>
+          <legend>Na co masz ochotę?</legend>
+          <label class="chip"><input type="radio" name="want" value="boulder"><span>Bez liny</span></label>
+          <label class="chip"><input type="radio" name="want" value="rope"><span>Z liną</span></label>
+          <label class="chip"><input type="radio" name="want" value="unsure" checked><span>Nie wiem</span></label>
+        </fieldset>
+        <fieldset>
+          <legend>Wspinałeś/aś się już?</legend>
+          <label class="chip"><input type="radio" name="exp" value="new" checked><span>Pierwszy raz</span></label>
+          <label class="chip"><input type="radio" name="exp" value="pro"><span>Umiem asekurować</span></label>
+        </fieldset>
+      </form>
+    </div>
+    <div class="receipt" data-receipt aria-live="polite"></div>
+  </div>
+</section>
+
+<!-- ───────────────── 04 CENNIK ───────────────── -->
+<section class="pricing panel" id="cennik" data-alti-mark="Cennik">
+  <div class="wrap">
+    <h2 class="h2">Wejdź raz. <br>Albo osiem razy.</h2>
+
+    <div class="tickets">
+      <article class="ticket reveal">
+        <header class="ticket__top">
+          <span class="mono">ZRW/WST.01</span>
+          <h3>Wstęp jednorazowy</h3>
+          <p class="ticket__price"><span>45</span> zł</p>
+          <p class="ticket__note">normalny i weekendowy</p>
+        </header>
+        <div class="ticket__stub">
+        <button class="ticket__tear mono" type="button" aria-pressed="false">ZERwIJ wzdłuż linii</button>
+        <ul class="ticket__list">
+          <li><span>Poranny — dni powszednie do 14:00</span><b>30 zł</b></li>
+          <li><span>Ulgowy — uczniowie i studenci do 26 r.ż.</span><b>38 zł</b></li>
+          <li><span>Studencki poniedziałek</span><b>30 zł</b></li>
+          <li><span>Mocny środek tygodnia — boulder + strefa mocy</span><b>30 zł</b></li>
+          <li><span>Rodzinny — rodzic + dziecko do 12 lat</span><b>70 zł</b></li>
+        </ul>
+        </div>
+      </article>
+
+      <article class="ticket ticket--accent reveal">
+        <header class="ticket__top">
+          <span class="mono">ZRW/KRN.08</span>
+          <h3>Karnet 8 wejść</h3>
+          <p class="ticket__price"><span>320</span> zł</p>
+          <p class="ticket__note">ważny 60 dni · 40 zł za wejście</p>
+        </header>
+        <div class="ticket__stub">
+        <button class="ticket__tear mono" type="button" aria-pressed="false">ZERwIJ wzdłuż linii</button>
+        <ul class="ticket__list">
+          <li><span>Karnet ulgowy — 8 wejść / 60 dni</span><b>240 zł</b></li>
+          <li><span>Zacznij od ZERwA — zajęcia wprowadzające</span><b>w cenie wejścia</b></li>
+          <li><span>Kurs ABC — 8 × 2 h + karnet</span><b>720 zł</b></li>
+        </ul>
+        </div>
+      </article>
+
+      <article class="ticket reveal">
+        <header class="ticket__top">
+          <span class="mono">ZRW/SPR.23</span>
+          <h3>Sprzęt na miejscu</h3>
+          <p class="ticket__price"><span>23</span> zł</p>
+          <p class="ticket__note">zestaw: buty, uprząż, woreczek</p>
+        </header>
+        <div class="ticket__stub">
+        <button class="ticket__tear mono" type="button" aria-pressed="false">ZERwIJ wzdłuż linii</button>
+        <ul class="ticket__list">
+          <li><span>Buty wspinaczkowe</span><b>15 zł</b></li>
+          <li><span>Uprząż</span><b>8 zł</b></li>
+          <li><span>Lina dynamiczna</span><b>15 zł</b></li>
+          <li><span>Karabinek + kubek</span><b>5 zł</b></li>
+          <li><span>Edelrid OHM</span><b>10 zł</b></li>
+        </ul>
+        </div>
+      </article>
+    </div>
+
+  </div>
+</section>
+
+<!-- ───────────────── KALKULATOR ───────────────── -->
+<section class="pricing pricing--calc panel" id="kalkulator">
+  <div class="wrap">
+    <div class="calc" data-calc>
+      <form class="calc__in" data-calc-form>
+        <h3 class="calc__title">Policz, co Ci się opłaca.</h3>
+        <label class="calc__range">
+          <span>Ile razy w miesiącu?</span>
+          <output data-calc-n>6</output>
+          <input type="range" name="n" min="1" max="16" value="6">
+        </label>
+        <fieldset class="seg"><legend>Bilet</legend>
+          <label><input type="radio" name="status" value="normal" checked><span>Normalny</span></label>
+          <label><input type="radio" name="status" value="ulga"><span>Uczeń / student &lt;26</span></label>
+        </fieldset>
+        <fieldset class="seg"><legend>Kiedy zwykle?</legend>
+          <label><input type="radio" name="when" value="morning"><span>Rano w tygodniu</span></label>
+          <label><input type="radio" name="when" value="afternoon" checked><span>Po 14:00</span></label>
+          <label><input type="radio" name="when" value="weekend"><span>Weekend</span></label>
+        </fieldset>
+        <fieldset class="seg"><legend>Sprzęt</legend>
+          <label><input type="radio" name="gear" value="own"><span>Mam swój</span></label>
+          <label><input type="radio" name="gear" value="shoes" checked><span>Pożyczam buty</span></label>
+          <label><input type="radio" name="gear" value="full"><span>Cały zestaw</span></label>
+        </fieldset>
+      </form>
+      <div class="calc__out" aria-live="polite">
+        <p class="mono calc__k">Najtaniej wyjdzie</p>
+        <p class="calc__best" data-calc-best></p>
+        <p class="calc__price"><span data-calc-month>0</span> zł <small>/ miesiąc</small></p>
+        <div class="bars" data-calc-bars></div>
+        <p class="calc__save" data-calc-save></p>
+        <ul class="calc__tips" data-calc-tips></ul>
+      </div>
+    </div>
+
+    <button class="fullprice__open" type="button" data-fullprice-open><span class="mono">+</span> Pełny cennik: instruktor, sekcje, kursy</button>
+    <dialog class="fullprice" data-fullprice aria-labelledby="fullprice-title">
+      <div class="fullprice__head">
+        <h3 id="fullprice-title">Pełny cennik</h3>
+        <button class="fullprice__close" type="button" data-fullprice-close aria-label="Zamknij">×</button>
+      </div>
+      <div class="fullprice__grid">
+        <div>
+          <h4 class="mono">Instruktor</h4>
+          <ul>
+            <li><span>Szkolenie z asekuracji na wędkę / 1 os.</span><b>80 zł</b></li>
+            <li><span>Każda następna osoba (max 4)</span><b>+60 zł</b></li>
+            <li><span>Kurs asekuracji z dołem / 2 × 2 h</span><b>380 zł</b></li>
+            <li><span>Wspinanie z instruktorem / 1 h</span><b>130 zł</b></li>
+            <li><span>Każda następna osoba (max 4)</span><b>+30 zł</b></li>
+            <li><span>Trening personalny / 1–2 os. / 1 h</span><b>220 zł</b></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="mono">Sekcje — dzieci i młodzież</h4>
+          <ul>
+            <li><span>Przedszkolaki (1 h) / 1× w tyg.</span><b>260 zł</b></li>
+            <li><span>Dzieci (1,5 h) / 1× w tyg.</span><b>310 zł</b></li>
+            <li><span>Dzieci (1,5 h) / 2× w tyg.</span><b>530 zł</b></li>
+            <li><span>Młodzież / 1× w tyg.</span><b>310 zł</b></li>
+            <li><span>Młodzież / 2× w tyg.</span><b>530 zł</b></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="mono">Sekcje — dorośli</h4>
+          <ul>
+            <li><span>1× w tyg. (1,5 h) — poranna, rodzinna</span><b>260 zł</b></li>
+            <li><span>1× w tyg. (2 h)</span><b>310 zł</b></li>
+            <li><span>2× w tyg. (2 h)</span><b>530 zł</b></li>
+          </ul>
+        </div>
+      </div>
+      <p class="fullprice__note">Osoby poniżej 18 lat: podpisane oświadczenie rodzica/opiekuna przy pierwszej wizycie. Poniżej 16 lat: tylko pod opieką rodzica lub opiekuna.</p>
+    </dialog>
+  </div>
+</section>
+
+<!-- ───────────────── REZERWA MOCY ───────────────── -->
+<section class="rezerwa wrap panel" id="wydarzenia" data-alti-mark="Wydarzenia">
+  <article class="feature">
+    <div class="feature__body">
+      <p class="mono">11–12.12.2026 · WOW Zerwa</p>
+      <h3 class="feature__title">Rezerwa Mocy</h3>
+      <p class="feature__text">25. edycja legendarnych zawodów — i ostatnia. Ćwierć wieku historii, dwa dni wspinania, jedno pożegnanie.</p>
+      <p class="feature__count"><span data-rezerwa-days>—</span> <small data-rezerwa-unit>dni</small></p>
+      <button class="btn btn--ghost" type="button" data-ics="rezerwa">[ Dodaj do kalendarza ]</button>
+    </div>
+    <figure class="feature__img"><img src="assets/img/rezerwa.png" alt="Plakat zawodów Rezerwa Mocy 2026" loading="lazy"></figure>
+  </article>
+</section>
+
+<!-- ───────────────── 05 WYDARZENIA ───────────────── -->
+<section class="events wrap panel" id="kalendarz">
+  <h2 class="h2">Najbliżej w kalendarzu.</h2>
+  <ul class="event-list" data-events>
+    <li class="event" data-img="assets/img/start-b.jpg">
+      <time class="mono">04.11.2026</time>
+      <h3>Kurs ABC Wspinania — start</h3>
+      <span class="event__tag mono">kurs</span>
+    </li>
+    <li class="event" data-img="assets/img/birthday.jpg">
+      <time class="mono">14–15.11.2026</time>
+      <h3>6.02 UP!Games × WOW Zerwa</h3>
+      <span class="event__tag mono">zawody dzieci</span>
+    </li>
+    <li class="event" data-img="assets/img/boulder-b.jpg">
+      <time class="mono">sezon 26/27</time>
+      <h3>Zapisy na sekcje dla dorosłych</h3>
+      <span class="event__tag mono">trwają</span>
+    </li>
+  </ul>
+  <figure class="event-preview" aria-hidden="true"><img alt="" data-event-preview></figure>
+</section>
+
+<!-- ───────────────── SŁOWNIK ───────────────── -->
+<section class="lingo wrap panel" id="slownik">
+  <h2 class="h2">Mów jak wspinacz.</h2>
+  <div class="lingo__grid">
+  <div class="grades" data-grades>
+    <div class="grades__tabs" role="tablist">
+      <button type="button" role="tab" aria-selected="true" data-scale="rope">Lina</button>
+      <button type="button" role="tab" aria-selected="false" data-scale="boulder">Bouldering</button>
+    </div>
+    <div class="grades__out" aria-live="polite" data-grades-out></div>
+    <input class="grades__range" type="range" min="0" value="4" data-grades-range aria-label="Stopień trudności">
+    <p class="grades__lvl" data-grades-lvl></p>
+    <p class="grades__note mono">Przeliczenia są orientacyjne — każda ściana wycenia trochę inaczej.</p>
+  </div>
+  <ul class="terms" data-terms></ul>
+  </div>
+</section>
+
+<!-- ───────────────── 06 KAWIARNIA ───────────────── -->
+<section class="cafe panel" id="kawiarnia" data-alti-mark="Kawiarnia">
+  <div class="wrap cafe__grid">
+    <div>
+      <h2 class="h2">Przed, po <br>i zamiast.</h2>
+    </div>
+    <p class="cafe__text">Kawy speciality z najlepszych palarni, ciasta pieczone na miejscu, tarty i piwa kraftowe. Miejsce na odpoczynek między próbami, spotkanie ze znajomymi albo pracę zdalną — nawet w dzień bez wspinania.</p>
+  </div>
+  <div class="drag" data-drag>
+    <div class="drag__track">
+      <figure><img src="assets/img/cafe.jpg" alt="Ekspres do kawy w kawiarni Zerwa" loading="lazy" draggable="false"></figure>
+      <figure><img src="assets/img/cafe-cakes.jpg" alt="Ciasta w witrynie kawiarni" loading="lazy" draggable="false"></figure>
+      <figure><img src="assets/img/boulder-b.jpg" alt="Odpoczynek pod ścianą boulderową" loading="lazy" draggable="false"></figure>
+      <figure><img src="assets/img/boulder.jpg" alt="Hala boulderowa" loading="lazy" draggable="false"></figure>
+      <figure><img src="assets/img/contact.jpg" alt="Ściana z liną z dołu" loading="lazy" draggable="false"></figure>
+    </div>
+    <p class="drag__hint mono" aria-hidden="true">&lt; przeciągnij &gt;</p>
+  </div>
+</section>
+
+<!-- ───────────────── 07 FAQ ───────────────── -->
+<section class="faq wrap panel" id="faq">
+  <h2 class="h2 faq__title">Zanim przyjdziesz.</h2>
+  <div class="file">
+    <div class="file__bar mono"><span class="file__dots"><i></i><i></i><i></i></span>FAQ.md</div>
+    <div class="file__body">
+      <details>
+        <summary><span class="mono hash">##</span> Czy muszę rezerwować wejście?</summary>
+        <p>Nie. Wizyty na WOW Zerwa nie trzeba umawiać — po prostu przyjdź w godzinach otwarcia. Rezerwacji wymagają tylko zajęcia z instruktorem.</p>
+      </details>
+      <details>
+        <summary><span class="mono hash">##</span> Czy wejście jest ograniczone czasowo?</summary>
+        <p>Nie. Z jednym biletem wspinasz się tak długo, jak masz siłę.</p>
+      </details>
+      <details>
+        <summary><span class="mono hash">##</span> Nigdy się nie wspinałem/am. Od czego zacząć?</summary>
+        <p>Od zajęć <strong>Zacznij od ZERwA</strong> (środa 19:00, sobota 15:00) — godzina z instruktorem w cenie wejścia. Bouldering możesz też spróbować sam/a od razu, bez szkolenia z asekuracji.</p>
+      </details>
+      <details>
+        <summary><span class="mono hash">##</span> Mam mniej niż 18 lat.</summary>
+        <p>Przy pierwszej wizycie zabierz podpisane oświadczenie rodzica/opiekuna. Jeśli nie masz 16 lat, wspinasz się pod opieką rodzica lub opiekuna.</p>
+      </details>
+      <details>
+        <summary><span class="mono hash">##</span> Czy honorujecie karty sportowe?</summary>
+        <p>Współpracujemy z Benefit Systems, Medicover Sport, FitProfit i PZU Sport. Szczegóły zasad wejścia potwierdzisz na recepcji.</p>
+      </details>
+      <details>
+        <summary><span class="mono hash">##</span> Organizujecie urodziny i wyjazdy firmowe?</summary>
+        <p>Tak — urodziny dla dzieci, zajęcia dla szkół, ferie oraz integracje dla firm. Napisz na <a href="mailto:kontakt@zerwa.pl">kontakt@zerwa.pl</a>.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ───────────────── 08 KONTAKT ───────────────── -->
+<footer class="contact panel" id="kontakt" data-alti-mark="Top">
+  <div class="wrap">
+    <h2 class="contact__title">Wpadnij<br>do nas.</h2>
+
+    <div class="contact__grid">
+      <div>
+        <h4 class="mono">Adres</h4>
+        <p>ul. Szczecińska 17D<br>54-517 Wrocław</p>
+        <p class="muted">Tramwaje 3, 10, 20</p>
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&query=WOW+Zerwa+Szczeci%C5%84ska+17D+Wroc%C5%82aw" target="_blank" rel="noopener">[ Wyznacz trasę ]</a>
+      </div>
+      <div>
+        <h4 class="mono">Godziny</h4>
+        <ul class="hours" data-hours>
+          <li data-days="1"><span>Poniedziałek</span><b>15:00 – 22:30</b></li>
+          <li data-days="2,3,4,5"><span>Wtorek – piątek</span><b>08:00 – 22:30</b></li>
+          <li data-days="6,0"><span>Sobota – niedziela</span><b>10:00 – 22:00</b></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="mono">Telefon / e-mail</h4>
+        <p><a href="tel:+48500706192">+48 500 706 192</a><br><a href="mailto:kontakt@zerwa.pl">kontakt@zerwa.pl</a></p>
+        <h4 class="mono">Social</h4>
+        <p><a href="https://www.instagram.com/zerwa_wow/" target="_blank" rel="noopener">Instagram ↗</a><br><a href="https://www.facebook.com/swzerwa/" target="_blank" rel="noopener">Facebook ↗</a></p>
+      </div>
+    </div>
+
+    <div class="contact__bottom">
+      <img src="assets/img/logo.svg" alt="Zerwa" width="140" height="40">
+      <p class="mono">© 2026 Wrocławski Ośrodek Wspinaczkowy Zerwa</p>
+      <a class="mono" href="#top">↑ na górę</a>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+<script src="features.js"></script>
+</body>
+</html>
