@@ -890,8 +890,8 @@ input[type="range"]::-moz-range-thumb { width: 18px; height: 18px; border-radius
 .team__track { display: flex; gap: 16px; width: max-content; animation: team-scroll 70s linear infinite; }
 .team__tile:hover .team__track { animation-play-state: paused; }
 .team__track li { width: clamp(130px, min(13vw, 24vh), 220px); flex: none; }
-.team__track img { width: 100%; height: auto; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 14px; filter: grayscale(1) contrast(1.05); transition: filter .5s; }
-.team__tile:hover .team__track img { filter: none; }
+.team__track img { width: 100%; height: auto; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 14px; transition: transform .5s var(--ease); }
+.team__track li:hover img { transform: translateY(-6px); }
 .team__track span { display: block; margin-top: 8px; font: 12px var(--mono); text-transform: uppercase; color: var(--ink-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 @keyframes team-scroll { to { transform: translateX(calc(-50% - 8px)); } }
 @media (max-width: 900px) { .team__head { grid-template-columns: minmax(0, 1fr); } }
