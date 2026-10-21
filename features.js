@@ -497,7 +497,7 @@
 
   /* ─── Full price list in a dialog ───────────────────── */
   const fullprice = document.querySelector('[data-fullprice]');
-  document.querySelector('[data-fullprice-open]').addEventListener('click', () => fullprice.showModal());
+  document.querySelectorAll('[data-fullprice-open]').forEach(b => b.addEventListener('click', () => fullprice.showModal()));
   fullprice.querySelector('[data-fullprice-close]').addEventListener('click', () => fullprice.close());
   fullprice.addEventListener('click', e => {                 // a click outside the box hits the backdrop
     const r = fullprice.getBoundingClientRect();

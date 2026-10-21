@@ -384,11 +384,23 @@
 <section class="rezerwa wrap panel" id="wydarzenia" data-alti-mark="Wydarzenia">
   <article class="feature">
     <div class="feature__body">
-      <p class="mono">11–12.12.2026 · WOW Zerwa</p>
+      <p class="mono">11–12.12.2026 · zawody boulderowe · WOW Zerwa</p>
       <h3 class="feature__title">Rezerwa Mocy</h3>
-      <p class="feature__text">25. edycja legendarnych zawodów — i ostatnia. Ćwierć wieku historii, dwa dni wspinania, jedno pożegnanie.</p>
-      <p class="feature__count"><span data-rezerwa-days>—</span> <small data-rezerwa-unit>dni</small></p>
-      <button class="btn btn--ghost" type="button" data-ics="rezerwa">[ Dodaj do kalendarza ]</button>
+      <p class="feature__text">25. edycja naszych legendarnych zawodów — i ostatnia. Towarzyska formuła, dużo wspinania, a obok Kiermasz Świąteczny.</p>
+      <dl class="feature__facts">
+        <div><dt>Eliminacje</dt><dd>40 boulderów, 7 grup po 2,5 h</dd></div>
+        <div><dt>Wielki finał</dt><dd>sobota wieczorem, 6 najlepszych Pań i Panów</dd></div>
+        <div><dt>Piątek 11.12</dt><dd>grupy 1–3: 16:00 · 18:30 · 21:00</dd></div>
+        <div><dt>Sobota 12.12</dt><dd>grupy 4–7: 8:30 · 11:00 · 13:30 · 16:00</dd></div>
+        <div><dt>Wpisowe</dt><dd>120 zł, zapisy online do 10.12</dd></div>
+        <div><dt>Koszulka</dt><dd>80 zł, zamówienia do 6.12</dd></div>
+      </dl>
+      <div class="feature__foot">
+        <p class="feature__count"><span data-rezerwa-days>—</span> <small data-rezerwa-unit>dni</small></p>
+        <a class="btn" href="https://plan4u.pl/zerwa/wroclaw/bookVenue.html#/form/step1/71" target="_blank" rel="noopener">Zapisz się →</a>
+        <a class="btn btn--line" href="https://plan4u.pl/zerwa/wroclaw/wyniki.html#/info" target="_blank" rel="noopener">Lista startowa</a>
+        <button class="btn btn--line" type="button" data-ics="rezerwa">Do kalendarza</button>
+      </div>
     </div>
     <figure class="feature__img"><img src="assets/img/rezerwa.png" alt="Plakat zawodów Rezerwa Mocy 2026" loading="lazy"></figure>
   </article>
@@ -397,24 +409,73 @@
 <!-- ───────────────── 05 WYDARZENIA ───────────────── -->
 <section class="events wrap panel" id="kalendarz">
   <h2 class="h2">Najbliżej w kalendarzu.</h2>
-  <ul class="event-list" data-events>
-    <li class="event" data-img="assets/img/start-b.jpg">
-      <time class="mono">04.11.2026</time>
-      <h3>Kurs ABC Wspinania — start</h3>
-      <span class="event__tag mono">kurs</span>
-    </li>
-    <li class="event" data-img="assets/img/birthday.jpg">
-      <time class="mono">14–15.11.2026</time>
-      <h3>6.02 UP!Games × WOW Zerwa</h3>
-      <span class="event__tag mono">zawody dzieci</span>
-    </li>
-    <li class="event" data-img="assets/img/boulder-b.jpg">
-      <time class="mono">sezon 26/27</time>
-      <h3>Zapisy na sekcje dla dorosłych</h3>
-      <span class="event__tag mono">trwają</span>
-    </li>
-  </ul>
-  <figure class="event-preview" aria-hidden="true"><img alt="" data-event-preview></figure>
+  <div class="events__grid">
+    <div class="event-list" role="tablist" aria-label="Wydarzenia" data-events>
+      <button class="event" type="button" role="tab" aria-selected="true" aria-controls="ev-abc" id="tab-abc">
+        <time class="mono">od 04.11 · środy 19:30</time>
+        <span class="event__title">Kurs ABC Wspinania</span>
+        <span class="event__tag mono">kurs · 18+</span>
+      </button>
+      <button class="event" type="button" role="tab" aria-selected="false" aria-controls="ev-up" id="tab-up">
+        <time class="mono">14–15.11</time>
+        <span class="event__title">6.02 UP!Games × WOW Zerwa</span>
+        <span class="event__tag mono">zawody · 5–12 lat</span>
+      </button>
+      <button class="event" type="button" role="tab" aria-selected="false" aria-controls="ev-sek" id="tab-sek">
+        <time class="mono">sezon 2026/27</time>
+        <span class="event__title">Sekcje dla dorosłych</span>
+        <span class="event__tag mono">zapisy trwają</span>
+      </button>
+      <a class="events__archive mono" href="https://zerwa.pl/wydarzenia/" target="_blank" rel="noopener">Archiwum: Baldomania 2026 i wyniki →</a>
+    </div>
+
+    <article class="ev" role="tabpanel" id="ev-abc" aria-labelledby="tab-abc">
+      <p class="ev__lead">8 zajęć z instruktorem po 2 godziny. Poznasz techniki wspinania i nauczysz się asekuracji z dołem i na wędkę — po kursie wspinasz się samodzielnie.</p>
+      <ul class="ev__facts">
+        <li><b>Kiedy</b><span>środy 19:30, 8 tygodni od 4 listopada</span></li>
+        <li><b>Prowadzi</b><span>Artur Bleichert</span></li>
+        <li><b>W cenie</b><span>zajęcia, sprzęt i karnet na 8 wejść z uprzężą do treningu między zajęciami</span></li>
+        <li><b>Buty</b><span>własne albo wypożyczone na ścianie</span></li>
+        <li><b>Dla kogo</b><span>tylko osoby pełnoletnie; liczba miejsc ograniczona</span></li>
+      </ul>
+      <div class="ev__foot">
+        <p class="ev__price">720 zł</p>
+        <a class="btn" href="https://zerwa.pl/kurs-abc-wspinania-start-4-11-2026/" target="_blank" rel="noopener">Zapisy →</a>
+      </div>
+    </article>
+
+    <article class="ev" role="tabpanel" id="ev-up" aria-labelledby="tab-up" hidden>
+      <p class="ev__lead">Najmłodsi wspinacze z całej Polski we Wrocławiu: trzecia edycja cyklu pod patronatem mistrzyni olimpijskiej Aleksandry Mirosław.</p>
+      <ul class="ev__facts">
+        <li><b>Sobota 14.11</b><span>na trudność: 5 grup od 8:00 do 20:30, kilkanaście dróg na wędkę</span></li>
+        <li><b>Niedziela 15.11</b><span>9:00 eliminacje na czas · 12:45 finały · 14:00 spotkanie z Aleksandrą Mirosław · 15:00 Wielki Finał cyklu</span></li>
+        <li><b>Kategorie</b><span>Krasnale 5–6 · Skrzaty 7–8 · Dzieci młodsze 9–10 · Dzieci 11–12 lat</span></li>
+        <li><b>Pakiet</b><span>wejściówka + koszulka 79 zł; koszulka gwarantowana przy zapisie do 4.11</span></li>
+        <li><b>Uwaga</b><span>start w obu konkurencjach = dwa osobne zapisy; potrzebne oświadczenie rodzica</span></li>
+      </ul>
+      <div class="ev__foot">
+        <p class="ev__price">79 zł</p>
+        <a class="btn" href="https://zerwa.pl/6-02-upgames-2026-x-wow-zerwa-14-15-11-2026/" target="_blank" rel="noopener">Zapisy i regulamin →</a>
+      </div>
+    </article>
+
+    <article class="ev" role="tabpanel" id="ev-sek" aria-labelledby="tab-sek" hidden>
+      <p class="ev__lead">Regularne treningi w grupie na każdym poziomie — od zera po średniozaawansowanych. Wolne miejsca:</p>
+      <table class="ev__slots">
+        <tr><th>Pon</th><td>19:30 <i>średniozaaw.</i></td><td></td></tr>
+        <tr><th>Wt</th><td>8:30 <i>mieszany</i></td><td>18:00 <i>średniozaaw.</i></td></tr>
+        <tr><th>Śr</th><td>8:00 <i>mieszany</i></td><td>19:30 <i>średniozaaw.</i></td></tr>
+        <tr><th>Czw</th><td>17:00 <i>kobieca, pocz.+</i></td><td>18:45 <i>średniozaaw.</i></td></tr>
+        <tr><th>Pt</th><td>8:00 <i>mieszany</i></td><td>19:15 <i>średniozaaw.</i></td></tr>
+        <tr><th>Sob</th><td>10:00 <i>od zera</i></td><td></td></tr>
+      </table>
+      <div class="ev__foot">
+        <p class="ev__price"><small>od</small> 260 zł</p>
+        <a class="btn" href="https://zerwa.pl/zapisydoroslisekcje/" target="_blank" rel="noopener">Zapisy →</a>
+        <button class="btn btn--line" type="button" data-fullprice-open>Cennik sekcji</button>
+      </div>
+    </article>
+  </div>
 </section>
 
 <!-- ───────────────── SŁOWNIK ───────────────── -->
