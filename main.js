@@ -171,26 +171,20 @@
     requestAnimationFrame(tick);
   }
 
-  /* ─── Events: list on the left picks the detail card ── */
-  const tabs = [...document.querySelectorAll('[data-events] [role="tab"]')];
-  const select = tab => tabs.forEach(t => {
-    const on = t === tab;
-    t.setAttribute('aria-selected', on);
-    t.tabIndex = on ? 0 : -1;
-    document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+  /* ─── Events: image follows the cursor ──────────────── */
+  const preview = document.querySelector('.event-preview');
+  const previewImg = document.querySelector('[data-event-preview]');
+  document.querySelectorAll('[data-events] .event').forEach(ev => {
+    new Image().src = ev.dataset.img; // warm the cache
+    ev.addEventListener('mouseenter', () => { previewImg.src = ev.dataset.img; preview.classList.add('is-on'); });
+    ev.addEventListener('mouseleave', () => preview.classList.remove('is-on'));
   });
-  tabs.forEach((t, i) => {
-    t.addEventListener('click', () => select(t));
-    t.addEventListener('keydown', e => {
-      const step = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[e.key];
-      if (!step) return;
-      e.preventDefault();
-      const next = tabs[(i + step + tabs.length) % tabs.length];
-      select(next);
-      next.focus();
-    });
-  });
-  select(tabs[0]);
+  addEventListener('mousemove', e => {
+    const w = preview.offsetWidth, h = preview.offsetHeight;
+    const x = e.clientX < innerWidth / 2 ? e.clientX + 40 + w / 2 : e.clientX - 40 - w / 2;
+    preview.style.left = `${clamp(x, w / 2 + 16, innerWidth - w / 2 - 16)}px`;
+    preview.style.top = `${clamp(e.clientY, h / 2 + 16, innerHeight - h / 2 - 16)}px`;
+  }, { passive: true });
 
   /* ─── Tickets: tear along the line ──────────────────── */
   const TEAR_LABEL = 'ZERwIJ wzdłuż linii';
