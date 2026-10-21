@@ -309,6 +309,24 @@ section { padding-block: clamp(80px, 10vw, 140px); }
 .event-preview.is-on { opacity: 1; transform: translate(-50%, -50%) scale(1); }
 .event-preview img { width: 100%; height: 100%; object-fit: cover; }
 .feature__foot .btn { margin-top: 0; }
+/* whole Rezerwa tile is a link: the CTA's ::after covers the card, the .ics button sits above it */
+.feature--link { position: relative; cursor: pointer; transition: transform .4s var(--ease), box-shadow .4s var(--ease); }
+.feature--link .feature__cta::after { content: ""; position: absolute; inset: 0; border-radius: inherit; z-index: 1; }
+.feature--link [data-ics] { position: relative; z-index: 2; }
+.feature--link .feature__img { overflow: hidden; }
+.feature--link .feature__img img { transition: transform .8s var(--ease); }
+.feature__go {
+  position: absolute; top: 24px; right: calc(27.5% + 24px); z-index: 2; pointer-events: none;
+  display: grid; place-items: center; width: 64px; height: 64px; border-radius: 50%;
+  border: 1px solid color-mix(in srgb, var(--white) 45%, transparent); color: var(--white); font-size: 24px;
+  transition: background .3s, color .3s, transform .4s var(--ease);
+}
+.feature--link:hover { transform: translateY(-4px); box-shadow: 0 24px 48px -24px color-mix(in srgb, var(--accent) 70%, transparent); }
+.feature--link:hover .feature__img img { transform: scale(1.05); }
+.feature--link:hover .feature__go { background: var(--white); color: var(--accent); transform: rotate(-45deg); }
+.feature--link:hover .feature__title { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 10px; }
+.feature--link:has(.feature__cta:focus-visible) { outline: 3px solid var(--ink); outline-offset: 4px; }
+@media (max-width: 900px) { .feature__go { right: 16px; top: 16px; width: 48px; height: 48px; font-size: 18px; } }
 .btn--line { background: transparent !important; color: inherit !important; box-shadow: inset 0 0 0 1px currentColor; cursor: pointer; border: 0; }
 
 /* ─── 06 Café ────────────────────────────────────────── */
