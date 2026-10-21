@@ -1,22 +1,23 @@
 #!/usr/bin/env python3
-"""Generate the event subpages from content/events.json.
+"""Generate the subpages from content/*.json.
 
-    python3 tools/build_events.py
+    python3 tools/build.py
 
-Writes wydarzenia/index.html and wydarzenia/<slug>/index.html. The output is
-committed, so the site still needs no build step to be served.
+Writes wydarzenia/index.html, wydarzenia/<slug>/index.html (from events.json)
+and zespol/index.html (from team.json). The output is committed, so the site
+still needs no build step to be served.
 """
 import json
 from html import escape
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "wydarzenia"
 e = escape
 
 
-def page(title, description, body, depth):
+def page(title, description, body, depth, current="wydarzenia", script=""):
     up = "../" * depth
+    cur = lambda name: ' aria-current="page"' if name == current else ""
     return f"""<!doctype html>
 <html lang="pl">
 <head>
@@ -37,7 +38,8 @@ def page(title, description, body, depth):
     <a href="{up}index.html#strefy">Strefy</a>
     <a href="{up}index.html#start">Jak zacząć</a>
     <a href="{up}index.html#cennik">Cennik</a>
-    <a href="{up}wydarzenia/" aria-current="page">Wydarzenia</a>
+    <a href="{up}wydarzenia/"{cur("wydarzenia")}>Wydarzenia</a>
+    <a href="{up}zespol/"{cur("zespol")}>Zespół</a>
     <a href="{up}index.html#kontakt">Kontakt</a>
   </nav>
 </header>
@@ -55,7 +57,7 @@ def page(title, description, body, depth):
     <p class="mono">© 2026 Wrocławski Ośrodek Wspinaczkowy Zerwa</p>
   </div>
 </footer>
-</body>
+{script}</body>
 </html>
 """
 
@@ -143,16 +145,90 @@ def index_page(data):
                 "Kursy wspinaczkowe, zawody i zapisy na sekcje na WOW Zerwa we Wrocławiu.", body, 1)
 
 
+def team_page(data):
+    def card(p):
+        nick = f' <span class="team-card__nick">„{e(p["nick"])}”</span>' if p.get("nick") else ""
+        img = f'<img src="../assets/img/team/{p["slug"]}.jpg" alt="{e(p["name"])}" loading="lazy" width="600" height="900">'
+        hl = f'<span class="team-card__hl mono">{e(p["highlight"])}</span>' if p.get("highlight") else ""
+        head = f'<span class="team-card__name">{e(p["name"])}{nick}</span>{hl}'
+        if not p.get("bio"):
+            return f'<li class="team-card"><figure>{img}</figure><p class="team-card__text">{head}</p></li>'
+        return (f'<li class="team-card team-card--bio"><button type="button" class="team-card__open" '
+                f'aria-haspopup="dialog" data-person="{p["slug"]}"><figure>{img}<span class="team-card__more mono">Poznaj →</span></figure>'
+                f'<span class="team-card__text">{head}</span></button>'
+                f'<p class="team-card__bio" id="bio-{p["slug"]}">{e(p["bio"])}</p></li>')
+
+    cards = "".join(card(p) for p in data["people"])
+    body = f"""<div class="sub-wrap">
+  <p class="crumbs mono"><a href="../index.html">Zerwa</a> / Zespół</p>
+  <div class="team-head">
+    <div>
+      <h1>Zespół</h1>
+      <p class="ev-lead">{e(data["intro"])}</p>
+    </div>
+    <figure class="team-head__img"><img src="../assets/img/team.jpg" alt="Instruktorzy WOW Zerwa przy ścianie" width="1800" height="1197"></figure>
+  </div>
+  <p class="team-count mono">{len(data["people"])} osób · instruktorzy, trenerzy, routesetterzy</p>
+  <ul class="team-grid">{cards}</ul>
+  <section class="team-cta">
+    <h2>Chcesz trenować z kimś z nas?</h2>
+    <p>Zajęcia indywidualne, sekcje i kursy — napisz, dobierzemy instruktora do Twojego poziomu.</p>
+    <a class="sub-btn" href="mailto:kontakt@zerwa.pl">kontakt@zerwa.pl →</a>
+  </section>
+</div>
+<dialog class="person" aria-labelledby="person-name">
+  <button class="person__close" type="button" aria-label="Zamknij">×</button>
+  <figure class="person__img"><img alt=""></figure>
+  <div class="person__body"><h2 id="person-name"></h2><p class="mono person__hl"></p><p class="person__bio"></p></div>
+</dialog>"""
+    script = """<script>
+  // Bios open in a dialog; without JS they stay visible under each card.
+  document.documentElement.classList.add('js');
+  const dlg = document.querySelector('.person');
+  document.querySelectorAll('[data-person]').forEach(btn => btn.addEventListener('click', () => {
+    const card = btn.closest('.team-card');
+    dlg.querySelector('img').src = card.querySelector('img').src;
+    dlg.querySelector('h2').innerHTML = card.querySelector('.team-card__name').innerHTML;
+    dlg.querySelector('.person__hl').textContent = card.querySelector('.team-card__hl')?.textContent || '';
+    dlg.querySelector('.person__bio').textContent = card.querySelector('.team-card__bio').textContent;
+    dlg.showModal();
+  }));
+  dlg.querySelector('.person__close').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => {
+    const r = dlg.getBoundingClientRect();
+    if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) dlg.close();
+  });
+</script>
+"""
+    return page("Zespół — instruktorzy WOW Zerwa Wrocław",
+                "Poznaj instruktorów i trenerów ścianki wspinaczkowej WOW Zerwa we Wrocławiu.",
+                body, 1, current="zespol", script=script)
+
+
 def main():
-    data = json.loads((ROOT / "content" / "events.json").read_text())
-    events = data["upcoming"]
-    OUT.mkdir(exist_ok=True)
-    (OUT / "index.html").write_text(index_page(data))
+    events_data = json.loads((ROOT / "content" / "events.json").read_text())
+    events = events_data["upcoming"]
+    out = ROOT / "wydarzenia"
+    out.mkdir(exist_ok=True)
+    (out / "index.html").write_text(index_page(events_data))
     for ev in events:
-        d = OUT / ev["slug"]
+        d = out / ev["slug"]
         d.mkdir(exist_ok=True)
         (d / "index.html").write_text(event_page(ev, [o for o in events if o is not ev]))
-    print(f"wrote {len(events) + 1} pages to {OUT.relative_to(ROOT)}/")
+
+    team = json.loads((ROOT / "content" / "team.json").read_text())
+    (ROOT / "zespol").mkdir(exist_ok=True)
+    (ROOT / "zespol" / "index.html").write_text(team_page(team))
+    home = ROOT / "index.html"
+    html = home.read_text()
+    start, end = "<!-- team:start (generated by tools/build.py from content/team.json) -->", "<!-- team:end -->"
+    faces = "".join(
+        f'<li><img src="assets/img/team/{p["slug"]}.jpg" alt="" loading="lazy" width="600" height="900">'
+        f'<span>{e(p["name"])}</span></li>' for p in team["people"])
+    strip = f'{start}\n      <ul class="team__track">{faces}{faces}</ul>\n      '   # twice for a seamless loop
+    a, b = html.index(start), html.index(end)
+    home.write_text(html[:a] + strip + html[b:])
+    print(f"wrote {len(events) + 1} event pages and zespol/index.html")
 
 
 if __name__ == "__main__":

@@ -66,8 +66,11 @@ leading color. Static HTML, CSS and JS, with no build step.
 ## Subpages (v4)
 - The homepage stays a one-screen-per-section showcase; details live on calm subpages
   (`sub.css`: same tokens, no snapping, sticky key-facts card, Event JSON-LD for search).
-- Events: `content/events.json` is the single source. `python3 tools/build_events.py`
-  writes `wydarzenia/index.html` (list + archive) and `wydarzenia/<slug>/index.html`.
-  The output is committed, so serving still needs no build. Homepage teasers link to them
-  and are edited by hand.
+- `python3 tools/build.py` regenerates every subpage; the output is committed, so serving
+  still needs no build.
+  - Events: `content/events.json` → `wydarzenia/index.html` (list + archive) and
+    `wydarzenia/<slug>/index.html`. Homepage event teasers are edited by hand.
+  - Team: `content/team.json` → `zespol/index.html` (portrait grid, bio in a dialog) and the
+    portrait strip on the homepage between `<!-- team:start -->` and `<!-- team:end -->`.
+    Photos: `assets/img/team/<slug>.jpg` (600×900).
 - Next candidates: `/dzieci/` (sekcje, urodziny, szkoły, ferie), `/dorosli/`, `/cennik/`.

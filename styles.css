@@ -871,6 +871,32 @@ input[type="range"]::-moz-range-thumb { width: 18px; height: 18px; border-radius
   .feature__count { font-size: 40px; }
 }
 
+/* ─── Zespół teaser: whole tile links to /zespol/ ───── */
+.team__tile { position: relative; cursor: pointer; }
+.team__head { display: grid; grid-template-columns: 1fr minmax(0, 420px); gap: 32px; align-items: end; }
+.team__lead { color: var(--ink-2); font-size: 18px; }
+.team__cta {
+  display: inline-flex; gap: 10px; margin-top: 18px; padding: 16px 24px; border-radius: 999px;
+  background: var(--accent); color: var(--white); text-decoration: none; font-weight: 500;
+}
+.team__cta span { transition: transform .3s var(--ease); }
+.team__cta::after { content: ""; position: absolute; inset: 0; z-index: 1; }   /* stretch the link over the tile */
+.team__tile:hover .team__cta span { transform: translateX(5px); }
+.team__tile:has(.team__cta:focus-visible) { outline: 3px solid var(--ink); outline-offset: 8px; border-radius: var(--radius); }
+.team__strip {
+  margin: clamp(24px, 5vh, 56px) calc(-1 * var(--gutter)) 0; overflow: hidden;
+  mask: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+}
+.team__track { display: flex; gap: 16px; width: max-content; animation: team-scroll 70s linear infinite; }
+.team__tile:hover .team__track { animation-play-state: paused; }
+.team__track li { width: clamp(130px, min(13vw, 24vh), 220px); flex: none; }
+.team__track img { width: 100%; height: auto; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 14px; filter: grayscale(1) contrast(1.05); transition: filter .5s; }
+.team__tile:hover .team__track img { filter: none; }
+.team__track span { display: block; margin-top: 8px; font: 12px var(--mono); text-transform: uppercase; color: var(--ink-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+@keyframes team-scroll { to { transform: translateX(calc(-50% - 8px)); } }
+@media (max-width: 900px) { .team__head { grid-template-columns: minmax(0, 1fr); } }
+@media (prefers-reduced-motion: reduce) { .team__track { animation: none; } .team__strip { overflow-x: auto; } }
+
 /* ─── Hero: live status + calls to action ───────────── */
 .live {
   display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; margin-top: 18px;
