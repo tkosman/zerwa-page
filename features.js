@@ -242,7 +242,7 @@
     const when = first && !(want === 'rope') ? `${introLabel(n)} (Zacznij od ZERwA)`
       : first ? 'Instruktora zarezerwuj mailowo: kontakt@zerwa.pl' : 'Kiedy chcesz — bez rezerwacji';
     const bring = ['wygodny strój sportowy', 'butelkę wody'];
-    if (kid) bring.push('oświadczenie rodzica (osoby < 18 lat)', 'dziecko < 16 lat wspina się z opiekunem');
+    if (kid) bring.push('<a href="https://zerwa.pl/wp-content/uploads/2023/10/NIEPELNOLETNI_oswiadczenie-rodzicow_ZERWA-2023.pdf" target="_blank" rel="noopener">oświadczenie rodzica</a> (osoby < 18 lat)', 'dziecko < 16 lat wspina się z opiekunem');
 
     return { lines, total: lines.reduce((s, l) => s + (l[1] || 0), 0), where, when, bring, perPerson: crew };
   }

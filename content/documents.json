@@ -1,0 +1,31 @@
+{
+  "intro": "Zgody, regulaminy i oświadczenia WOW Zerwa dla dzieci i dorosłych. Stosując się do nich dbasz o bezpieczeństwo swoje i innych. Każda osoba korzystająca ze ściany potwierdza oświadczeniem, że zna regulamin i zasady obowiązujące na ściance; osoby niepełnoletnie potrzebują zgody rodziców.",
+  "groups": [
+    {"title": "Przed pierwszą wizytą", "docs": [
+      {"title": "Regulamin WOW Zerwa", "for": "wszyscy",
+       "note": "Zasady korzystania ze ściany. Przy pierwszej wizycie potwierdzasz, że go znasz.",
+       "url": "https://zerwa.pl/wp-content/uploads/2025/08/REGULAMIN-WOW-ZERWA_2025_19.08.2025.pdf"},
+      {"title": "Oświadczenie rodziców lub opiekunów osób niepełnoletnich", "for": "poniżej 18 lat",
+       "note": "Wydrukuj, podpisz i przynieś przy pierwszej wizycie. Dzieci poniżej 16 lat wspinają się pod opieką rodzica lub opiekuna.",
+       "url": "https://zerwa.pl/wp-content/uploads/2023/10/NIEPELNOLETNI_oswiadczenie-rodzicow_ZERWA-2023.pdf"}
+    ]},
+    {"title": "Zawody", "docs": [
+      {"title": "Zgoda na udział w zawodach osób niepełnoletnich", "for": "zawodnicy poniżej 18 lat",
+       "note": "Potrzebna do startu w zawodach organizowanych na ścianie, np. Rezerwie Mocy.",
+       "url": "https://zerwa.pl/wp-content/uploads/2026/10/Oswiadczenie_rodzicow_rezerwa_20261013-1.pdf"}
+    ]},
+    {"title": "Zakupy i zapisy online", "docs": [
+      {"title": "Regulamin sprzedaży internetowej", "for": "zakupy online",
+       "note": "Zasady zakupów karnetów, kursów i zajęć przez internet.",
+       "url": "https://zerwa.pl/wp-content/uploads/2025/04/Regulamin-sprzedazy-internetowej-WOW-Zerwa_2025.pdf"},
+      {"title": "Regulamin Panelu Klienta WOW Zerwa", "for": "konto klienta",
+       "note": "Zasady korzystania z Panelu Klienta, przez który zapisujesz się na sekcje i zajęcia.",
+       "url": "https://zerwa.pl/wp-content/uploads/2025/04/Regulamin-Portalu-Klienta_2025.pdf"}
+    ]},
+    {"title": "Bezpieczeństwo dzieci", "docs": [
+      {"title": "Standardy ochrony małoletnich", "for": "rodzice i opiekunowie",
+       "note": "Pełna wersja zasad, według których chronimy dzieci i młodzież na WOW Zerwa.",
+       "url": "https://zerwa.pl/wp-content/uploads/2023/04/Standardy_ochrony_maloletnich_WOWZERWA_pelna_wersja_AS-KRP_as.pdf"}
+    ]}
+  ]
+}

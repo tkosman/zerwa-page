@@ -832,8 +832,9 @@ input[type="range"]::-moz-range-thumb { width: 18px; height: 18px; border-radius
 .pricing--calc .calc__in { gap: clamp(12px, 2.2vh, 22px); }
 .pricing--calc .calc__out { gap: 8px; }
 .pricing--calc .fullprice__open { padding: 18px 0; }
-.faq__title { margin-bottom: clamp(20px, 4vh, 48px); }
-.faq .file summary { padding-block: clamp(12px, 2.1vh, 20px); }
+.faq__title { margin-bottom: clamp(16px, 3vh, 40px); font-size: clamp(36px, min(5.2vw, 7.5vh), 84px); }
+.faq .file summary { padding-block: clamp(9px, 1.45vh, 18px); }
+.faq .file details p { padding-bottom: 14px; max-width: 860px; }
 .lingo__grid .grades__out { flex-wrap: nowrap; gap: clamp(16px, 2.4vw, 40px); }
 .lingo__grid .grade b { font-size: clamp(30px, min(3.2vw, 7vh), 56px); white-space: nowrap; }
 
@@ -896,6 +897,8 @@ input[type="range"]::-moz-range-thumb { width: 18px; height: 18px; border-radius
 @keyframes team-scroll { to { transform: translateX(calc(-50% - 8px)); } }
 @media (max-width: 900px) { .team__head { grid-template-columns: minmax(0, 1fr); } }
 @media (prefers-reduced-motion: reduce) { .team__track { animation: none; } .team__strip { overflow-x: auto; } }
+
+.file__body a, .receipt__info a, .fullprice__note a { color: var(--accent); text-underline-offset: 3px; }
 
 /* ─── Hero: live status + calls to action ───────────── */
 .live {
